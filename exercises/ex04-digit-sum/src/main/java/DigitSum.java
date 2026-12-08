@@ -21,7 +21,15 @@ public class DigitSum {
      * @return the sum of its decimal digits
      */
     public static int digitSum(int n) {
-        // TODO: complete
-        return 0;
+        n = Math.abs(n);
+        String word = String.valueOf(n);
+        String[] characters = word.split("");
+        int sum = 0;
+
+        for (String c : characters){
+            n = Integer.parseInt(c);
+            sum += n;
+        }
+        return sum;
     }
 }
